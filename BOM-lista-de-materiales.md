@@ -1,4 +1,4 @@
-### Lista de materiales para montaje de una impresora 3d lalita ordenados por tipo y procedencia
+# Lista de materiales para montaje de una impresora 3d lalita ordenados por tipo y procedencia
 
 ***
 
