@@ -1,5 +1,10 @@
-# Lista de materiales para montaje de una impresora 3d lalita ordenados por tipo y procedencia
-## PERFILERÍA
+### Lista de materiales para montaje de una impresora 3d lalita ordenados por tipo y procedencia
+
+*****
+
+## PERFILERÍA (makerbeam)
+![](https://github.com/DiegoLale/LALITA/blob/master/src/perfileria.jpg)
+***
 Perfilería de makerbeam precortada. Se puede pedir piezas largas y cortarlas, pero las precortadas traen ya preroscados ambos extremos y las medidas son fiables.
 No se recomienda hacerlo manualmente por lo difícil que resulta alcanzar una buena precisión.
 
