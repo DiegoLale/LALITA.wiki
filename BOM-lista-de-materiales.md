@@ -1,6 +1,6 @@
 ### Lista de materiales para montaje de una impresora 3d lalita ordenados por tipo y procedencia
 
-*****
+***
 
 ## PERFILERÍA (makerbeam)
 ![](https://github.com/DiegoLale/LALITA/blob/master/src/perfileria.jpg)
@@ -24,3 +24,7 @@ _Perfil de **150mm**:_ 4 piezas
 _Perfil de **60mm**:_ 6 piezas
 [negro](https://www.makerbeam.com/makerbeam-60mm-8p-black-makerbeam.html)
 [plata](https://www.makerbeam.com/makerbeam-60mm-8p-clear-makerbeam.html)
+***
+***
+## TORNILLERÍA (makerbeam)
+Tornillería propia de makerbeam con la cabeza encastrable en la perfilería.
