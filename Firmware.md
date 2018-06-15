@@ -37,3 +37,5 @@ No es necesario. Realmente este parámetro se utiliza para funciones que la impr
 Justo antes está la lista de los sensores de temperatura, deberás poner en _TEMP_SENSOR_0_ el que tengas en el hotend y en _TEMP_SENSOR_BED_ el que tengas en la base.
 
 
+to be continuará o no, vete tu a saber
+
