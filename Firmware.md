@@ -7,7 +7,7 @@ La carpeta [FIRMWARE](https://github.com/DiegoLale/LALITA/tree/master/firmware) 
 [descarga de firmware](https://github.com/DiegoLale/LALITA/blob/master/firmware/marlin_may_2018.zip)
 
 ## modificaciones del firmware original
-Esta es una información técnica para aquellos que quieran saber el por qué de los cambios. No es necesario saber todo esto.
+Esta es una información técnica para aquellos que quieran saber el por qué de los cambios. No es necesario saber todo esto. Un poquito también es para saber yo por que lo hice... tampoco voy a mentir... de momento. :innocent:
 
 Los numeros de línea son aproximados, bueno, no... son exactos, aunque puede que en una versión diferente no sean exactos, buscando (ctrl + f) los nombres deberían aparecer.
 
